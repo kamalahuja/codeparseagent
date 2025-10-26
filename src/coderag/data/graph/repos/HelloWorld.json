@@ -1,0 +1,35 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "class",
+      "id": "HelloWorld.ProgramTest"
+    },
+    {
+      "type": "method",
+      "body": "{\n\t\treturn 5 + 9;\n\t}",
+      "signature": "public int ClassAdd()",
+      "id": "HelloWorld.HelloWorld.ProgramTest.ClassAdd"
+    },
+    {
+      "type": "method",
+      "body": "{\n\t\treturn 4*5;\n\t}",
+      "signature": "public int ClassMultiply()",
+      "id": "HelloWorld.HelloWorld.ProgramTest.ClassMultiply"
+    }
+  ],
+  "links": [
+    {
+      "type": "contains",
+      "source": "HelloWorld.ProgramTest",
+      "target": "HelloWorld.HelloWorld.ProgramTest.ClassAdd"
+    },
+    {
+      "type": "contains",
+      "source": "HelloWorld.ProgramTest",
+      "target": "HelloWorld.HelloWorld.ProgramTest.ClassMultiply"
+    }
+  ]
+}

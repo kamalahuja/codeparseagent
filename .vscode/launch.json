@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Run coderag module",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "coderag",
+      "justMyCode": true
+    },
+    {
+      "name": "Python: Run cli.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/coderag/cli.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+  {
+      "name": "Debug Specific Pytest Method",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": [
+        "-q",
+        "${workspaceFolder}/tests/test_codechunkservice.py::TestCodeChunkerService::test_chunk_code"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": false
+  }
+  ]
+}
